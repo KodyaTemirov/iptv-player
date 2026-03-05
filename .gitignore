@@ -1,0 +1,20 @@
+# Build
+.build/
+DerivedData/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Swift Package Manager
+Package.resolved
+.swiftpm/
+
+# Claude
+.claude/
